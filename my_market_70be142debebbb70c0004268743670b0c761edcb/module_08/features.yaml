@@ -1,0 +1,35 @@
+- so_that: Jackson can find a time to exercise with a buddy.
+  as_a: Instructor
+  headline: Workout Scheduling
+  i_want: Pick a sport and available workout time.
+  business_value: 85
+  value_why: >-
+    Helps users find convenient workout times and makes exercising with a buddy
+    easier. Copy
+  tech_note: >-
+    Build a scheduling interface that allows users to select a sport, choose
+    available workout times, and coordinate with a workout buddy. Copy
+  effort: 3
+  feature: feature_01
+- so_that: Jackson can get a workout that fits his energy and schedule.
+  as_a: Instructor
+  headline: AI Workout Matching
+  i_want: 🤖 AI recommends workouts and matches compatible workout buddies.
+  business_value: 95
+  value_why: >-
+    AI matches users with compatible workout partners, increasing motivation and
+    helping them stay consistent.
+  tech_note: Use AI to match users based on schedules, fitness goals, and preferences.
+  effort: 1
+  feature: feature_01
+- so_that: Jackson can stay motivated by exercising with someone he chooses.
+  as_a: Instructor
+  headline: Buddy Approval
+  i_want: 👤 Review and approve a workout buddy before scheduling.
+  business_value: 90
+  value_why: >-
+    Allows users to choose their workout partners, improving comfort, trust, and
+    participation.
+  tech_note: Create an interface where users can accept or decline workout partners.
+  effort: 3
+  feature: feature_01
